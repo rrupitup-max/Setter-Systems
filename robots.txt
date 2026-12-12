@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rrupitup-max.github.io/Setter-Systems/sitemap.xml
