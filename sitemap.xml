@@ -1,6 +1,8 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://rrupitup-max.github.io/Setter-Systems/</loc>
-  </url>
+  <url><loc>https://rrupitup-max.github.io/Setter-Systems/</loc></url>
+  <url><loc>https://rrupitup-max.github.io/Setter-Systems/guides/</loc></url>
+  <url><loc>https://rrupitup-max.github.io/Setter-Systems/guides/dm-setting-script/</loc></url>
+  <url><loc>https://rrupitup-max.github.io/Setter-Systems/guides/qualify-leads-in-dms/</loc></url>
+  <url><loc>https://rrupitup-max.github.io/Setter-Systems/guides/handle-objections-in-dms/</loc></url>
 </urlset>
