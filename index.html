@@ -271,6 +271,66 @@
       html { scroll-behavior: auto; }
       *, *:before, *:after { transition: none !important; }
     }
+  
+    /* Vibrant indigo, cyan/teal and coral/amber shadow-melt accents.
+       Gradient borders stay behind content so text remains crisp and readable. */
+    .hero {
+      background:
+        radial-gradient(ellipse at 78% 42%, rgba(34, 211, 238, .24), transparent 35%),
+        radial-gradient(ellipse at 18% 8%, rgba(124, 58, 237, .30), transparent 38%),
+        radial-gradient(ellipse at 88% 92%, rgba(251, 113, 133, .18), transparent 32%),
+        linear-gradient(125deg, #071326 0%, #101b3d 48%, #07344a 100%);
+      box-shadow:
+        -18px 32px 90px -52px rgba(124, 58, 237, .52),
+        18px 38px 100px -58px rgba(34, 211, 238, .42),
+        0 48px 110px -66px rgba(251, 146, 60, .34);
+    }
+    .free-card {
+      border: 1px solid transparent;
+      background:
+        linear-gradient(125deg, rgba(255,255,255,.98), rgba(244,249,255,.98)) padding-box,
+        linear-gradient(125deg, rgba(124,58,237,.72), rgba(34,211,238,.78) 48%, rgba(251,146,60,.72)) border-box;
+      box-shadow:
+        -14px 18px 46px -34px rgba(124, 58, 237, .48),
+        14px 22px 52px -38px rgba(34, 211, 238, .42),
+        0 28px 58px -44px rgba(251, 146, 60, .36),
+        0 18px 48px rgba(11, 31, 57, .09);
+      transition: transform .28s ease, box-shadow .28s ease, background .28s ease;
+    }
+    .free-card:hover {
+      transform: translateY(-3px);
+      box-shadow:
+        -18px 24px 54px -34px rgba(124, 58, 237, .58),
+        18px 28px 60px -36px rgba(34, 211, 238, .52),
+        0 34px 66px -42px rgba(251, 146, 60, .44),
+        0 22px 52px rgba(11, 31, 57, .11);
+    }
+    .product-card {
+      border: 1px solid transparent;
+      background:
+        linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(130deg, rgba(124,58,237,.72), rgba(34,211,238,.82) 48%, rgba(251,146,60,.76)) border-box;
+      box-shadow:
+        -12px 18px 44px -34px rgba(124, 58, 237, .48),
+        12px 22px 48px -36px rgba(34, 211, 238, .42),
+        0 28px 54px -42px rgba(251, 146, 60, .36),
+        0 14px 38px rgba(12,35,65,.07);
+      transition: transform .28s ease, box-shadow .28s ease, filter .28s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      filter: saturate(1.06);
+      box-shadow:
+        -17px 24px 52px -32px rgba(124, 58, 237, .58),
+        17px 28px 58px -34px rgba(34, 211, 238, .52),
+        0 34px 62px -40px rgba(251, 146, 60, .44),
+        0 22px 48px rgba(12,35,65,.10);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .free-card, .product-card { transition: none !important; }
+      .free-card:hover, .product-card:hover { transform: none; }
+    }
+
   </style>
 </head>
 <body>
@@ -352,7 +412,7 @@
           <div class="free-action">
             <div style="font-size:3.4rem; margin-bottom:8px;" aria-hidden="true">✉</div>
             <strong style="display:block; font:800 1.05rem 'Manrope',sans-serif; margin-bottom:7px;">Get instant access by email</strong>
-            <span style="display:block; color:#75859b; font-size:.88rem; line-height:1.6; margin-bottom:17px;">Get instant access by email — delivered straight to your inbox. No spam.</span>
+            <span style="display:block; color:#75859b; font-size:.88rem; line-height:1.6; margin-bottom:17px;">Delivered straight to your inbox — no spam.</span>
             <a class="btn" href="https://preview.mailerlite.io/preview/2751012/forms/202603819074324323" target="_blank" rel="noopener noreferrer">Open Signup Form&nbsp; ↗</a>
             
           </div>
