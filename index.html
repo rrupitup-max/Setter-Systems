@@ -32,16 +32,17 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"></noscript>
   <style>
     :root {
       --ink: #08172b;
       --ink-2: #102642;
-      --blue: #287bff;
+      --blue: #1764e8;
       --blue-2: #55a5ff;
       --cyan: #72d8ff;
       --paper: #f5f8fc;
-      --muted: #66758b;
+      --muted: #5d6c82;
       --line: #dce5ef;
       --white: #fff;
       --green: #16a66a;
@@ -139,7 +140,7 @@
       transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
     }
     .btn:hover { transform: translateY(-2px); }
-    .btn-blue { color: #fff; background: linear-gradient(135deg, #3995ff, #1764e8); box-shadow: 0 12px 27px rgba(26,105,236,.25); }
+    .btn-blue { color: #fff; background: linear-gradient(135deg, #1764e8, #1558c0); box-shadow: 0 12px 27px rgba(26,105,236,.25); }
     .btn-outline { color: #e7f2ff; border: 1px solid rgba(203,225,255,.28); background: rgba(255,255,255,.045); }
     .hero-note { margin-top: 18px; color: #8fa8c6; font-size: .84rem; }
     .hero-art { min-height: 390px; position: relative; display: flex; align-items: center; justify-content: center; }
@@ -189,8 +190,8 @@
     .free-benefits { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 0 0 24px; padding: 0; list-style: none; color: #33465f; font-size: .9rem; font-weight: 700; }
     .free-benefits li:before { content: "✓"; color: var(--blue); font-weight: 900; margin-right: 8px; }
     .free-action { position: relative; z-index: 1; min-width: 220px; text-align: center; }
-    .free-action .btn { width: 100%; background: linear-gradient(135deg, #17b978, #07945f); box-shadow: 0 12px 25px rgba(12,157,98,.2); color: white; }
-    .free-action small { display: block; margin-top: 11px; color: #8290a4; font-size: .75rem; }
+    .free-action .btn { width: 100%; background: linear-gradient(135deg, #087b50, #067347); box-shadow: 0 12px 25px rgba(12,157,98,.2); color: white; }
+    .free-action small { display: block; margin-top: 11px; color: #5d6c82; font-size: .75rem; }
 
     .products-section { background: #edf3fa; }
     .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; }
@@ -214,7 +215,7 @@
     .features li:before { content: "✓"; display: inline-grid; place-items: center; width: 19px; height: 19px; margin-right: 9px; border-radius: 50%; background: #e8f2ff; color: var(--blue); font-size: .75rem; font-weight: 900; }
     .buy-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 18px; border-top: 1px solid #edf1f6; }
     .price { font: 800 2rem "Manrope", sans-serif; letter-spacing: -.06em; color: #0b1b32; }
-    .price small { display: block; font: 500 .72rem "DM Sans", sans-serif; letter-spacing: 0; color: #8a97a9; }
+    .price small { display: block; font: 500 .72rem "DM Sans", sans-serif; letter-spacing: 0; color: #5d6c82; }
     .buy-row .btn { min-height: 46px; padding-inline: 17px; font-size: .87rem; }
 
     .closing { padding: 68px 0; background: linear-gradient(130deg, #071426, #0e2b50); color: white; text-align: center; }
